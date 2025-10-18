@@ -9,8 +9,8 @@ const Header = () => {
           <Calculator className="text-white" size={32} />
         </div>
         <div>
-          <h1 className="text-3xl font-bold text-gray-800">PT. Inovasi Mitra Sejati</h1>
-          <p className="text-gray-600">Kalkulator Angsuran Kredit Mobil</p>
+          <h1 className="text-3xl font-bold text-gray-800">PT. Inovasi Mitra Sejati Finance</h1>
+          <p className="text-gray-600">Kalkulator Angsuran Kredit Mobil IMS</p>
         </div>
       </div>
     </div>
